@@ -49,3 +49,7 @@ set at the top of each script.
 | `validation.R` | prediction of the validation set |
 
 The results are stored in `./results` and `./CV`.
+
+#### License
+
+MIT License, see `LICENSE`.
